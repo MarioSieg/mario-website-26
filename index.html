@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="" />
+    <meta name="author" content="Mario Sieg" />
+    <title>Mario Sieg</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <!-- Image rails — auto-filled from the /media folder by js/rails.js.
+         Just drop image files into /media; no need to edit this. -->
+    <aside class="rail rail-left" aria-hidden="true">
+      <div class="rail-track"></div>
+    </aside>
+    <aside class="rail rail-right" aria-hidden="true">
+      <div class="rail-track"></div>
+    </aside>
+
+    <main>
+      <!-- Top bar -->
+      <nav class="nav">
+        <div class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
+        </div>
+      </nav>
+
+      <!-- Masthead (always visible) -->
+      <img class="photo" src="/mario.jpg" alt="Mario Sieg" width="720" height="576" />
+      <h1>Mario Sieg</h1>
+      <p class="subtitle">Your one-line description here</p>
+
+      <!-- ============ HOME view ============ -->
+      <section class="view active" id="home">
+        <p>
+          Hey, I'm Mario. Write a short intro here. Add
+          <a href="#">links</a> inline like this.
+        </p>
+
+        <h2>Section</h2>
+        <ul>
+          <li>First item</li>
+          <li>Second item, maybe with a <a href="#">link</a></li>
+          <li><em>Italic item</em> for emphasis</li>
+        </ul>
+
+        <h2>Another section</h2>
+        <ul>
+          <li>Item one</li>
+          <li>Item two</li>
+        </ul>
+      </section>
+
+      <!-- ============ PROJECTS view ============ -->
+      <section class="view" id="projects">
+        <h2>Projects</h2>
+        <ul>
+          <li>
+            <a href="#">project-one</a> — one line on what it is.
+          </li>
+          <li>
+            <a href="#">project-two</a> — one line on what it is.
+          </li>
+          <li>
+            <a href="#">project-three</a> — one line on what it is.
+          </li>
+        </ul>
+      </section>
+
+      <!-- ============ ABOUT view ============ -->
+      <section class="view" id="about">
+        <h2>About</h2>
+        <p>
+          Write your longer about text here — background, what you're into,
+          what you're building. This is its own view, so it stays on the same
+          page (the side galleries keep drifting, nothing reloads).
+        </p>
+        <p>
+          Add as many paragraphs, <a href="#">links</a> and lists as you like.
+        </p>
+      </section>
+
+      <!-- Footer (always visible) -->
+      <footer>
+        <a href="#">X</a> ·
+        <a href="mailto:mario.sieg.64@gmail.com">Email</a>
+      </footer>
+    </main>
+
+    <script type="module" src="/js/rails.js"></script>
+    <script type="module" src="/js/router.js"></script>
+  </body>
+</html>

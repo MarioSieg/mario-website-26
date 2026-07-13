@@ -1,0 +1,180 @@
+/* Minimal white base (vincentweisser.com) + a touch of
+   Alexander Calder — primary colors, black wire, kinetic. */
+
+:root {
+  --red: #e4271b;
+  --blue: #1e56a0;
+  --yellow: #f6be00;
+  --ink: #111111;
+}
+
+body {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 6rem;
+  background: #ffffff;
+  color: var(--ink);
+  font-family: "EB Garamond", Georgia, "Times New Roman", serif;
+  font-size: 1.2rem;
+  font-weight: 400;
+  line-height: 1.9;
+}
+
+::selection {
+  background: var(--yellow);
+  color: var(--ink);
+}
+
+/* Top navigation: black M mark + links */
+.nav {
+  display: flex;
+  align-items: center;
+  margin-bottom: 2.5rem;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.25rem;
+  font-size: 0.95rem;
+}
+
+.nav-links a.active {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+/* Views: only the active one is shown (switched by js/router.js) */
+.view {
+  display: none;
+}
+.view.active {
+  display: block;
+}
+
+/* Photo */
+.photo {
+  display: block;
+  width: 220px;
+  height: auto;
+  border-radius: 6px;
+  margin: 0 0 1.75rem;
+}
+
+/* Headings */
+h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0 0 0.25rem;
+}
+
+.subtitle {
+  color: #555555;
+  margin: 0 0 2rem;
+}
+
+h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 2.5rem 0 0.75rem;
+}
+
+/* Calder dot before each section title, cycling primaries */
+h2::before {
+  content: "";
+  flex: none;
+  width: 0.62rem;
+  height: 0.62rem;
+  border-radius: 50%;
+  background: var(--red);
+}
+h2:nth-of-type(3n + 2)::before {
+  background: var(--blue);
+}
+h2:nth-of-type(3n + 3)::before {
+  background: var(--yellow);
+}
+
+/* Body text */
+p {
+  margin: 0 0 1rem;
+}
+
+/* Lists */
+ul {
+  margin: 0 0 1rem;
+  padding-left: 1.25rem;
+}
+
+li {
+  margin-bottom: 0.35rem;
+}
+
+li::marker {
+  color: var(--red);
+}
+
+/* Links */
+a {
+  color: var(--blue);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  margin-top: 4rem;
+  color: #555555;
+  font-size: 0.95rem;
+}
+
+/* ---- Side image rails: auto-scrolling galleries ---- */
+.rail {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 150px;
+  overflow-y: auto; /* scrollable by hand */
+  overflow-x: hidden;
+  z-index: 4;
+  overscroll-behavior: contain; /* don't chain scroll to the page */
+  scrollbar-width: none; /* hide scrollbar (Firefox) */
+  /* soft fade at top & bottom edges */
+  -webkit-mask-image: linear-gradient(
+    to bottom, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(
+    to bottom, transparent, #000 8%, #000 92%, transparent);
+}
+
+.rail::-webkit-scrollbar {
+  display: none; /* hide scrollbar (Chrome/Safari) */
+}
+
+.rail-left {
+  left: 0;
+}
+.rail-right {
+  right: 0;
+}
+
+.rail-track {
+  display: flex;
+  flex-direction: column;
+}
+
+.rail-track img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-bottom: 8px solid #ffffff; /* separator = page background, so it reads as a gap */
+}
+
+/* Hide the rails when the margins get too tight */
+@media (max-width: 78rem) {
+  .rail { display: none; }
+}
