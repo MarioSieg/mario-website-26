@@ -4,6 +4,11 @@
 const views = document.querySelectorAll(".view");
 const links = document.querySelectorAll(".nav-links a");
 const photo = document.querySelector(".photo");
+// Masthead identity (name + tagline) shows on Home only, like the photo.
+const masthead = [
+  document.querySelector("main > h1"),
+  document.querySelector(".subtitle"),
+];
 
 function route() {
   const hash = location.hash.slice(1) || "home";
@@ -15,8 +20,12 @@ function route() {
     a.classList.toggle("active", a.getAttribute("href") === "#" + active)
   );
 
-  // Photo shows on Home only
-  if (photo) photo.style.display = active === "home" ? "" : "none";
+  // Photo + masthead identity show on Home only
+  const homeOnly = active === "home" ? "" : "none";
+  if (photo) photo.style.display = homeOnly;
+  masthead.forEach((el) => {
+    if (el) el.style.display = homeOnly;
+  });
 
   window.scrollTo(0, 0);
 }

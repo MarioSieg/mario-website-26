@@ -14,10 +14,10 @@ body {
   padding: 3rem 1.25rem 6rem;
   background: #ffffff;
   color: var(--ink);
-  font-family: "EB Garamond", Georgia, "Times New Roman", serif;
-  font-size: 1.2rem;
-  font-weight: 400;
-  line-height: 1.9;
+  font-family: "Cormorant Garamond", "EB Garamond", Georgia, "Times New Roman", serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.7;
 }
 
 ::selection {
@@ -34,13 +34,25 @@ body {
 
 .nav-links {
   display: flex;
-  gap: 1.25rem;
-  font-size: 0.95rem;
+  gap: 1.75rem;
+  font-size: 1.35rem;
+}
+
+/* Tabs sit in the site's serif voice: muted ink, not link-blue */
+.nav-links a {
+  position: relative;
+  color: #777777;
+}
+
+.nav-links a:hover {
+  color: var(--ink);
+  text-decoration: none;
 }
 
 .nav-links a.active {
   color: var(--ink);
   text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
 /* Views: only the active one is shown (switched by js/router.js) */
@@ -54,16 +66,75 @@ body {
 /* Photo */
 .photo {
   display: block;
-  width: 220px;
+  width: 340px;
+  max-width: 100%;
   height: auto;
   border-radius: 6px;
   margin: 0 0 1.75rem;
 }
 
+/* Interests & Projects: one block each — big photo + small image on the right */
+.interests,
+.projects {
+  display: grid;
+  gap: 2rem;
+  margin: 0 0 1.5rem;
+}
+
+/* Project description line under the media */
+.project-desc {
+  margin: 0.6rem 0 0;
+}
+
+.interest-label {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 0 0 0.6rem;
+}
+
+.interest-media {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+}
+
+/* The main photo of you doing it (swap the placeholder src) */
+.interest-photo {
+  flex: 1 1 auto;
+  width: 100%;
+  max-width: 340px;
+  aspect-ratio: 4 / 3;
+  height: auto;
+  object-fit: cover;
+  border-radius: 6px;
+  background: #f0f0f0; /* shows through until a real photo is added */
+}
+
+/* The small image on the right */
+.interest-thumb {
+  flex: none;
+  width: 96px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 6px;
+  background: #f0f0f0;
+}
+
+/* About image (end of the About view) */
+.about-image {
+  display: block;
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin: 2rem 0 0;
+}
+
 /* Headings */
 h1 {
-  font-size: 1.5rem;
-  font-weight: 600;
+  font-size: 2.3rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
   margin: 0 0 0.25rem;
 }
 
@@ -76,25 +147,19 @@ h2 {
   display: flex;
   align-items: center;
   gap: 0.6rem;
-  font-size: 1.2rem;
-  font-weight: 600;
+  font-size: 1.6rem;
+  font-weight: 700;
   margin: 2.5rem 0 0.75rem;
 }
 
-/* Calder dot before each section title, cycling primaries */
+/* Dot before each section title — uniform ink */
 h2::before {
   content: "";
   flex: none;
   width: 0.62rem;
   height: 0.62rem;
   border-radius: 50%;
-  background: var(--red);
-}
-h2:nth-of-type(3n + 2)::before {
-  background: var(--blue);
-}
-h2:nth-of-type(3n + 3)::before {
-  background: var(--yellow);
+  background: var(--ink);
 }
 
 /* Body text */
@@ -130,7 +195,36 @@ a:hover {
 footer {
   margin-top: 4rem;
   color: #555555;
-  font-size: 0.95rem;
+  font-size: 1.2rem;
+}
+
+/* Easter egg: just a chill guy in the corner, keeping it low-key */
+.chill-guy {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 50%;
+  z-index: 6;
+  opacity: 0.4;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  cursor: default;
+}
+
+.chill-guy:hover {
+  opacity: 1;
+  transform: translateY(-3px) rotate(-4deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chill-guy {
+    transition: opacity 0.25s ease;
+  }
+  .chill-guy:hover {
+    transform: none;
+  }
 }
 
 /* ---- Side image rails: auto-scrolling galleries ---- */

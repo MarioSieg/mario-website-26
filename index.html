@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/css/style.css" />
@@ -37,7 +37,7 @@
       </nav>
 
       <!-- Masthead (always visible) -->
-      <img class="photo" src="/mario.jpg" alt="Mario Sieg" width="720" height="576" />
+      <img class="photo" src="/mario.webp" alt="Mario Sieg" width="720" height="576" />
       <h1>Mario Sieg</h1>
       <p class="subtitle">Your one-line description here</p>
 
@@ -65,30 +65,52 @@
       <!-- ============ PROJECTS view ============ -->
       <section class="view" id="projects">
         <h2>Projects</h2>
-        <ul>
-          <li>
-            <a href="#">project-one</a> — one line on what it is.
-          </li>
-          <li>
-            <a href="#">project-two</a> — one line on what it is.
-          </li>
-          <li>
-            <a href="#">project-three</a> — one line on what it is.
-          </li>
-        </ul>
+
+        <!-- One block per project. Placeholder stock photos (picsum.photos,
+             seeded so each is stable). Replace .interest-photo / .interest-thumb
+             with real project pics and edit .project-desc with the description. -->
+        <div class="projects">
+          <div class="project">
+            <h3 class="interest-label">Magnetron</h3>
+            <div class="interest-media">
+              <img class="interest-photo" src="https://picsum.photos/seed/magnetron/680/510" alt="Magnetron" />
+              <img class="interest-thumb" src="https://picsum.photos/seed/magnetron-b/200/200" alt="" />
+            </div>
+            <p class="project-desc">One line on what it is — add your description here.</p>
+          </div>
+
+          <div class="project">
+            <h3 class="interest-label">My Vulkan Engine</h3>
+            <div class="interest-media">
+              <img class="interest-photo" src="https://picsum.photos/seed/vulkan/680/510" alt="My Vulkan Engine" />
+              <img class="interest-thumb" src="https://picsum.photos/seed/vulkan-b/200/200" alt="" />
+            </div>
+            <p class="project-desc">One line on what it is — add your description here.</p>
+          </div>
+        </div>
       </section>
 
       <!-- ============ ABOUT view ============ -->
       <section class="view" id="about">
         <h2>About</h2>
         <p>
-          Write your longer about text here — background, what you're into,
-          what you're building. This is its own view, so it stays on the same
-          page (the side galleries keep drifting, nothing reloads).
+          I'm also interested in
         </p>
-        <p>
-          Add as many paragraphs, <a href="#">links</a> and lists as you like.
-        </p>
+
+        <ul>
+          <li>Poetry and Writing</li>
+          <li>Kinetic Art</li>
+          <li>Playing the concertina</li>
+          <li>Bouldering and climbing</li>
+          <li>Techno-clubs and hacker-spaces</li>
+          <li>High Voltage Engineering</li>
+          <li>Weather Measurement Systems</li>
+          <li>Antennas and Transmission Technology</li>
+        </ul>
+        <img class="about-image" src="/media/other/gadse.jpeg" alt="" />
+
+        <!-- Easter egg: just a chill guy, only hanging out on the About page -->
+        <img class="chill-guy" src="/media/other/chill-guy.jpg" alt="just a chill guy" title="just a chill guy" />
       </section>
 
       <!-- Footer (always visible) -->
