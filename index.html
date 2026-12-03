@@ -3,17 +3,43 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="" />
+    <meta name="description" content="Software engineer and researcher in Berlin working on ML systems, GPU kernels, compilers and graphics. Currently building Magnetron, an ML framework and compiler." />
     <meta name="author" content="Mario Sieg" />
+    <meta name="theme-color" content="#000000" />
     <title>Mario Sieg</title>
+    <link rel="canonical" href="https://mariosieg.xyz/" />
+
+    <!-- Link previews (Open Graph / X) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mario Sieg" />
+    <meta property="og:url" content="https://mariosieg.xyz/" />
+    <meta property="og:title" content="Mario Sieg · Software Engineer &amp; Researcher" />
+    <meta property="og:description" content="Software engineer and researcher in Berlin working on ML systems, GPU kernels, compilers and graphics. Currently building Magnetron, an ML framework and compiler." />
+    <meta property="og:image" content="https://mariosieg.xyz/og-image.jpg" />
+    <meta property="og:image:width" content="720" />
+    <meta property="og:image:height" content="576" />
+    <meta property="og:image:alt" content="Portrait of Mario Sieg" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:site" content="@_mario_neo_" />
+    <meta name="twitter:creator" content="@_mario_neo_" />
+
+    <!-- Structured data for search engines -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Mario Sieg",
+        "url": "https://mariosieg.xyz/",
+        "image": "https://mariosieg.xyz/og-image.jpg",
+        "jobTitle": "Software Engineer and Researcher",
+        "address": { "@type": "PostalAddress", "addressLocality": "Berlin", "addressCountry": "DE" },
+        "knowsAbout": ["Machine learning systems", "GPU kernels", "Compilers", "Graphics programming", "High-performance computing"],
+        "sameAs": ["https://github.com/MarioSieg", "https://x.com/_mario_neo_"]
+      }
+    </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="shortcut icon" href="/favicon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,600;0,700;1,400&display=swap"
-      rel="stylesheet"
-    />
     <link rel="stylesheet" href="/css/style.css" />
   </head>
   <body>
@@ -27,30 +53,27 @@
     </aside>
 
     <main>
-      <!-- Top bar -->
-      <nav class="nav">
-        <div class="nav-links">
-          <a href="#home">Home</a>
-          <a href="#projects">Projects</a>
-          <a href="#about">About</a>
-        </div>
-      </nav>
-
       <!-- Masthead (always visible) -->
       <img class="photo" src="/mario.webp" alt="Mario Sieg" width="720" height="576" />
       <h1>Mario Sieg</h1>
-      <p class="subtitle">Software Engineer · Researcher · Designer</p>
+      <p class="subtitle">Software Engineer · Researcher</p>
 
       <!-- ============ HOME view ============ -->
       <section class="view active" id="home">
         <p>
-          Hello there, I'm Mario and welcome to my personal site.<br>
-          I've been building software for over 10 years now, from modern game engines to compilers and ML runtimes, with a focus
-          on high performance and low-level systems engineering crossing CPU and GPU optimization.<br>
+          I started with writing game engines as a kid - graphics led to compilers and programming language design, which led to machine learning systems and high-performance computing.<br>
           I live and work in Berlin, with occasional visits to the bay area.
         </p>
 
-        <h2>Areas of Interest</h2>
+        <h2>Now</h2>
+        <ul>
+          <li><a href="https://github.com/MarioSieg/magnetron">Magnetron</a>, a custom ML framework and compiler
+            <span class="details">Tensor library | Autograd | SIMD | CUDA | Runtime kernel compiler</span></li>
+          <li><a href="https://github.com/magnetron-research-group/magnetron-models">Magnetron Models</a> Model training and inference using <a href="https://github.com/MarioSieg/magnetron">Magnetron</a>
+            <span class="details">Qwen 3, 3.5, 3.8 | Qwen-Image 2.1 | Whisper</span></li>
+        </ul>
+
+        <h2>Obsessions</h2>
         <ul>
           <li>Machine learning systems
             <span class="details">ML frameworks | GPU kernels | Distributed training | Model architectures</span></li>
@@ -64,8 +87,6 @@
 
         <h2>Things I've built</h2>
         <ul>
-          <li><a href="https://github.com/MarioSieg/magnetron">Magnetron</a>, a custom ML framework outperforming PyTorch
-            <span class="details">Tensor library | Autograd | SIMD | CUDA | Runtime kernel compiler</span></li>
           <li>Soliton Engine, a Vulkan game engine for interactive art
             <span class="details">PBR | LuaJIT scripting | Hot reloading | Scriptable render pipeline</span></li>
           <li>Neo, an experimental programming language
@@ -78,17 +99,37 @@
         <h2>Work</h2>
         <ul>
           <li><a href="https://www.primeintellect.ai">Prime Intellect</a>, AI research engineer
-            <span class="details">Decentralized training for INTELLECT-1 | int8 CUDA kernels</span></li>
+            <span class="details">Distributed training | CUDA & Triton kernels | RL training performance</span></li>
           <li>Sybit, software engineering apprenticeship and working student</li>
         </ul>
 
         <h2>Tools</h2>
         <p>
-          C, C++, Rust, x86-64 assembly, Python, Lua, CUDA, Vulkan, PyTorch, Linux.
+          I work mostly close to the metal with C (99), C++ (17,20,23,26), CUDA, occasionally assembly (x86-64 AVX-512, sometimes aarch64 and even loongarch64), but also Python, Lua and from time to time Rust and C#.
         </p>
+
+        <h2>Outside the matrix</h2>
+        <ul>
+          <li>Poetry and writing</li>
+          <li>Kinetic art</li>
+          <li>Game design</li>
+          <li>Playing the concertina</li>
+          <li>Bouldering and climbing</li>
+          <li>Techno clubs and hackerspaces</li>
+          <li>High-voltage engineering</li>
+          <li>Weather measurement systems</li>
+          <li>Antennas and transmission technology</li>
+        </ul>
+        <img class="about-image" src="/media/other/gadse.webp" alt="" width="440" height="390" loading="lazy" />
+
+        <!-- Easter egg: just a chill guy, hanging out on the Home page -->
+        <img class="chill-guy" src="/media/other/chill-guy.webp" width="132" height="132" alt="just a chill guy" title="just a chill guy" />
       </section>
 
-      <!-- ============ PROJECTS view ============ -->
+      <!-- ============ PROJECTS view (disabled) ============
+           Wrapped in <template> so it is not rendered and its images are not
+           loaded. To re-enable: remove the <template> tags and add the nav back. -->
+      <template id="projects-disabled">
       <section class="view" id="projects">
         <h2>Projects</h2>
 
@@ -115,36 +156,14 @@
           </div>
         </div>
       </section>
-
-      <!-- ============ ABOUT view ============ -->
-      <section class="view" id="about">
-        <h2>About</h2>
-        <p>
-          I'm also interested in
-        </p>
-
-        <ul>
-          <li>Poetry and Writing</li>
-          <li>Kinetic Art</li>
-          <li>Fashion Design</li>
-          <li>Game Design</li>
-          <li>Playing the concertina</li>
-          <li>Bouldering and climbing</li>
-          <li>Techno-clubs and hacker-spaces</li>
-          <li>High Voltage Engineering</li>
-          <li>Weather Measurement Systems</li>
-          <li>Antennas and Transmission Technology</li>
-        </ul>
-        <img class="about-image" src="/media/other/gadse.jpeg" alt="" />
-
-        <!-- Easter egg: just a chill guy, only hanging out on the About page -->
-        <img class="chill-guy" src="/media/other/chill-guy.jpg" alt="just a chill guy" title="just a chill guy" />
-      </section>
+      </template>
 
       <!-- Footer (always visible) -->
       <footer>
-        <a href="#">X</a> ·
+        <a href="https://github.com/MarioSieg">GitHub</a> ·
+        <a href="https://x.com/_mario_neo_">X</a> ·
         <a href="mailto:mario.sieg.64@gmail.com">Email</a>
+        <p class="copyright">&copy; 2026 Mario Sieg</p>
       </footer>
     </main>
 
