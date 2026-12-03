@@ -3,26 +3,27 @@
 
 :root {
   --red: #e4271b;
-  --blue: #1e56a0;
+  --blue: #6fa8ff;
   --yellow: #f6be00;
-  --ink: #111111;
+  --ink: #ffffff;
+  --bg: #000000;
 }
 
 body {
   max-width: 42rem;
   margin: 0 auto;
   padding: 3rem 1.25rem 6rem;
-  background: #ffffff;
+  background: var(--bg);
   color: var(--ink);
-  font-family: "Cormorant Garamond", "EB Garamond", Georgia, "Times New Roman", serif;
-  font-size: 1.5rem;
-  font-weight: 500;
-  line-height: 1.7;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 1.2rem;
+  font-weight: 400;
+  line-height: 1.65;
 }
 
 ::selection {
   background: var(--yellow);
-  color: var(--ink);
+  color: #111111;
 }
 
 /* Top navigation: black M mark + links */
@@ -35,13 +36,13 @@ body {
 .nav-links {
   display: flex;
   gap: 1.75rem;
-  font-size: 1.35rem;
+  font-size: 1.1rem;
 }
 
 /* Tabs sit in the site's serif voice: muted ink, not link-blue */
 .nav-links a {
   position: relative;
-  color: #777777;
+  color: #888888;
 }
 
 .nav-links a:hover {
@@ -87,7 +88,7 @@ body {
 }
 
 .interest-label {
-  font-size: 1.4rem;
+  font-size: 1.2rem;
   font-weight: 700;
   margin: 0 0 0.6rem;
 }
@@ -107,7 +108,7 @@ body {
   height: auto;
   object-fit: cover;
   border-radius: 6px;
-  background: #f0f0f0; /* shows through until a real photo is added */
+  background: #1a1a1a; /* shows through until a real photo is added */
 }
 
 /* The small image on the right */
@@ -117,7 +118,7 @@ body {
   aspect-ratio: 1 / 1;
   object-fit: cover;
   border-radius: 6px;
-  background: #f0f0f0;
+  background: #1a1a1a;
 }
 
 /* About image (end of the About view) */
@@ -132,14 +133,14 @@ body {
 
 /* Headings */
 h1 {
-  font-size: 2.3rem;
+  font-size: 2rem;
   font-weight: 700;
   letter-spacing: 0.01em;
   margin: 0 0 0.25rem;
 }
 
 .subtitle {
-  color: #555555;
+  color: #aaaaaa;
   margin: 0 0 2rem;
 }
 
@@ -147,7 +148,7 @@ h2 {
   display: flex;
   align-items: center;
   gap: 0.6rem;
-  font-size: 1.6rem;
+  font-size: 1.35rem;
   font-weight: 700;
   margin: 2.5rem 0 0.75rem;
 }
@@ -178,7 +179,15 @@ li {
 }
 
 li::marker {
-  color: var(--red);
+  color: var(--ink);
+}
+
+/* Tech details on their own line under a list item */
+.details {
+  display: block;
+  color: #aaaaaa;
+  font-size: 0.85em;
+  line-height: 1.4;
 }
 
 /* Links */
@@ -194,8 +203,8 @@ a:hover {
 /* Footer */
 footer {
   margin-top: 4rem;
-  color: #555555;
-  font-size: 1.2rem;
+  color: #aaaaaa;
+  font-size: 1rem;
 }
 
 /* Easter egg: just a chill guy in the corner, keeping it low-key */
@@ -265,7 +274,7 @@ footer {
   display: block;
   width: 100%;
   height: auto;
-  border-bottom: 8px solid #ffffff; /* separator = page background, so it reads as a gap */
+  border-bottom: 8px solid var(--bg); /* separator = page background, so it reads as a gap */
 }
 
 /* Hide the rails when the margins get too tight */

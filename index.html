@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,600;0,700;1,400&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/css/style.css" />
@@ -39,27 +39,53 @@
       <!-- Masthead (always visible) -->
       <img class="photo" src="/mario.webp" alt="Mario Sieg" width="720" height="576" />
       <h1>Mario Sieg</h1>
-      <p class="subtitle">Your one-line description here</p>
+      <p class="subtitle">Software Engineer · Researcher · Designer</p>
 
       <!-- ============ HOME view ============ -->
       <section class="view active" id="home">
         <p>
-          Hey, I'm Mario. Write a short intro here. Add
-          <a href="#">links</a> inline like this.
+          Hello there, I'm Mario and welcome to my personal site.<br>
+          I've been building software for over 10 years now, from modern game engines to compilers and ML runtimes, with a focus
+          on high performance and low-level systems engineering crossing CPU and GPU optimization.<br>
+          I live and work in Berlin, with occasional visits to the bay area.
         </p>
 
-        <h2>Section</h2>
+        <h2>Areas of Interest</h2>
         <ul>
-          <li>First item</li>
-          <li>Second item, maybe with a <a href="#">link</a></li>
-          <li><em>Italic item</em> for emphasis</li>
+          <li>Machine learning systems
+            <span class="details">ML frameworks | GPU kernels | Distributed training | Model architectures</span></li>
+          <li>Graphics programming
+            <span class="details">Vulkan, Direct 3D12 | Real-time rendering | Shaders | Game engines</span></li>
+          <li>Compilers &amp; language runtimes
+            <span class="details">JIT compilation | Virtual machines | Garbage collection | Machine code synthesis</span></li>
+          <li>High-performance computing
+            <span class="details">SIMD (AVX-512, SVE) | CUDA | Memory allocators</span></li>
         </ul>
 
-        <h2>Another section</h2>
+        <h2>Things I've built</h2>
         <ul>
-          <li>Item one</li>
-          <li>Item two</li>
+          <li><a href="https://github.com/MarioSieg/magnetron">Magnetron</a>, a custom ML framework outperforming PyTorch
+            <span class="details">Tensor library | Autograd | SIMD | CUDA | Runtime kernel compiler</span></li>
+          <li>Soliton Engine, a Vulkan game engine for interactive art
+            <span class="details">PBR | LuaJIT scripting | Hot reloading | Scriptable render pipeline</span></li>
+          <li>Neo, an experimental programming language
+            <span class="details">Compiler | Bytecode VM | Generational GC | x86-64 JIT</span></li>
+          <li>Nominax, an auto-parallelizing VM runtime
+            <span class="details">2nd prize at Jugend Forscht</span></li>
+          <li>Nukklerma: Robot Warfare, a 3D game I published on Steam at 14</li>
         </ul>
+
+        <h2>Work</h2>
+        <ul>
+          <li><a href="https://www.primeintellect.ai">Prime Intellect</a>, AI research engineer
+            <span class="details">Decentralized training for INTELLECT-1 | int8 CUDA kernels</span></li>
+          <li>Sybit, software engineering apprenticeship and working student</li>
+        </ul>
+
+        <h2>Tools</h2>
+        <p>
+          C, C++, Rust, x86-64 assembly, Python, Lua, CUDA, Vulkan, PyTorch, Linux.
+        </p>
       </section>
 
       <!-- ============ PROJECTS view ============ -->
@@ -100,6 +126,8 @@
         <ul>
           <li>Poetry and Writing</li>
           <li>Kinetic Art</li>
+          <li>Fashion Design</li>
+          <li>Game Design</li>
           <li>Playing the concertina</li>
           <li>Bouldering and climbing</li>
           <li>Techno-clubs and hacker-spaces</li>
